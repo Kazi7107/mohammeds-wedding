@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohammed's Wedding</title>
+<meta name="claude:search" content="Mohammed's wedding, 22 December 2026: photographs and films of the night, from the rose tables to Hosat and Agha Jaan.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300;1,6..72,400&family=Amiri:wght@400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f7f5f1; --ink:#1c1a18; --soft:#6f6a63; --line:rgba(28,26,24,.12);
+  --m:clamp(16px,4vw,64px); --g:clamp(12px,1.6vw,28px);
+  --ease:cubic-bezier(.16,1,.3,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--paper);color:var(--ink);-webkit-text-size-adjust:100%}
+body{font-family:"Newsreader",Georgia,serif;font-weight:400;font-size:15px;line-height:1.45;letter-spacing:.005em;overflow-x:hidden}
+img,video{display:block;width:100%;height:auto}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+a{color:inherit}
+
+/* chrome */
+.top{position:fixed;inset:0 0 auto 0;display:flex;justify-content:space-between;align-items:baseline;padding:18px var(--m);z-index:20;mix-blend-mode:difference;color:#f7f5f1;pointer-events:none}
+.top>*{pointer-events:auto}
+.mark{letter-spacing:.14em;text-transform:uppercase;font-size:13px}
+.top nav{display:flex;gap:18px;font-size:14px}
+.top nav button{opacity:.9}
+.top nav button:hover{text-decoration:underline;text-underline-offset:3px}
+.foot{position:fixed;inset:auto 0 0 0;display:flex;justify-content:space-between;align-items:baseline;padding:14px var(--m);z-index:20;font-size:13px;mix-blend-mode:difference;color:#f7f5f1;pointer-events:none}
+.foot>*{pointer-events:auto}
+.foot i{font-style:italic}
+.foot .where{display:flex;gap:22px}
+.foot .num{font-variant-numeric:tabular-nums;min-width:2ch;text-align:right}
+
+/* cover */
+.cover{position:relative;height:100svh;min-height:600px;overflow:hidden}
+.cover figure{position:absolute;margin:0;overflow:hidden;background:#e9e6e0;cursor:zoom-in;will-change:transform}
+.cover figure img{height:100%;object-fit:cover;opacity:1}
+.cover .c0{left:29vw;top:15%;width:46vw;aspect-ratio:3/2;z-index:1}
+.cover .c1{left:4vw;top:33%;width:18vw;aspect-ratio:2/3;z-index:2}
+.cover .c2{right:4vw;top:10%;width:15vw;aspect-ratio:2/3;z-index:2}
+.cover .c3{left:71vw;top:52%;width:11vw;aspect-ratio:2/3;z-index:3}
+.cover .c4{left:19vw;top:9%;width:8vw;aspect-ratio:2/3;z-index:0}
+.cover .name{position:absolute;inset:0;z-index:5;pointer-events:none;color:#fff;mix-blend-mode:difference}
+.cover h1{font-weight:300;font-size:min(14.5vw,23svh);letter-spacing:-.045em;line-height:.82;margin:0}
+.cover h1 .ln{position:absolute;display:block;overflow:hidden;padding:0 .04em .08em}
+.cover h1 .l1{left:calc(var(--m) - .05em);top:calc(9% + 20px)}
+.cover h1 .l2{right:calc(var(--m) - .02em);bottom:5%;font-style:italic;letter-spacing:-.035em}
+.cover h1 .ln>span{display:inline-block}
+.cover .date{position:absolute;left:var(--m);bottom:calc(5% + 1.2em);font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+.cover figure>.in{height:100%;opacity:0;transform:scale(1.08)}
+.ready .cover figure>.in{opacity:1;transform:none;transition:opacity 1.2s var(--ease),transform 2s var(--ease)}
+.ready .cover .c1>.in{transition-delay:.12s}.ready .cover .c2>.in{transition-delay:.22s}.ready .cover .c3>.in{transition-delay:.32s}.ready .cover .c4>.in{transition-delay:.42s}
+.cover h1 .ln>span{transform:translateY(108%)}
+.ready .cover h1 .ln>span{transform:none;transition:transform 1.6s var(--ease) .35s}
+.ready .cover h1 .l2>span{transition-delay:.55s}
+.cover .date{opacity:0}
+.ready .cover .date{opacity:1;transition:opacity 1.2s ease 1s}
+
+/* intro */
+.intro{display:grid;grid-template-columns:repeat(12,1fr);gap:var(--g);padding:14vh var(--m) 0;align-items:end}
+.intro .who{grid-column:1/4;font-size:15px}
+.intro .who i{display:block;color:var(--soft)}
+.intro figure{grid-column:4/9}
+.intro .note{grid-column:10/13;font-size:16px;line-height:1.5}
+.intro .note p+p{margin-top:1em}
+.intro .note .bism{font-family:Amiri,serif;font-size:26px;line-height:1.6;direction:rtl;text-align:left;margin-bottom:.4em}
+.intro .note .cg{font-size:clamp(24px,2.2vw,34px);font-weight:300;line-height:1.1;letter-spacing:-.01em}
+
+/* story grid */
+.story{padding:0 var(--m)}
+.row{display:flex;gap:var(--g);margin:0 0 var(--g);align-items:flex-start}
+.row>.fig{min-width:0}
+.row.solo{justify-content:center}
+.row.tight{margin-bottom:var(--g)}
+.fig{margin:0;position:relative;cursor:zoom-in}
+.fig .ph{position:relative;overflow:hidden;background:#e9e6e0}
+.fig img{transition:transform 1.6s var(--ease),opacity .9s ease;opacity:0}
+.fig img.ld{opacity:1}
+.fig figcaption{margin-top:7px;font-size:12px;color:var(--soft);display:flex;gap:12px;font-variant-numeric:tabular-nums}
+.fig figcaption i{font-style:italic}
+.fig .say{margin:10px 0 0;font-style:italic;font-weight:300;font-size:clamp(17px,1.5vw,22px);line-height:1.3;letter-spacing:-.005em;max-width:32ch}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .8s var(--ease),transform 1.2s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.rv .ph img{transform:scale(1.06)}
+.rv.in .ph img{transform:scale(1)}
+
+/* chapter heads */
+.chap{display:grid;grid-template-columns:repeat(12,1fr);gap:var(--g);margin:clamp(72px,13vh,150px) 0 clamp(24px,4vh,44px);align-items:baseline}
+.chap .n{grid-column:1/3;font-size:13px;color:var(--soft);font-variant-numeric:tabular-nums}
+.chap h2{grid-column:3/10;font-weight:300;font-size:clamp(30px,4.2vw,64px);letter-spacing:-.015em;line-height:1}
+.chap h2 i{font-weight:300}
+.chap .t{grid-column:10/13;text-align:right;font-size:13px;color:var(--soft);font-style:italic}
+
+/* full bleed */
+.bleed{margin-left:calc(-1*var(--m));margin-right:calc(-1*var(--m))}
+.bleed .fig figcaption{padding:0 var(--m)}
+.bleed .fig .say{padding:0 var(--m)}
+.film{position:relative;background:#111;cursor:default}
+.film video{width:100%;max-height:100svh;object-fit:cover;aspect-ratio:16/9}
+.film video+video{position:absolute;inset:0;height:100%}
+.film video.off{opacity:0}
+.film{cursor:pointer}
+.film .snd{position:absolute;right:var(--m);bottom:12px;color:#f7f5f1;font-size:13px;font-style:italic;padding:10px 0;border-bottom:1px solid rgba(247,245,241,.5)}
+.film .ctl,.film .x{display:none}
+.film.fs{position:fixed;inset:0;z-index:60;background:#000;display:grid;place-items:center;cursor:default}
+.film.fs video{position:absolute;inset:0;width:100%;height:100%;max-height:none;aspect-ratio:auto!important;object-fit:contain}
+.film.fs .snd,.film.fs .fc{display:none}
+.film.fs .x{display:block;position:absolute;top:max(14px,env(safe-area-inset-top));right:var(--m);z-index:3;color:#f7f5f1;font-size:14px;padding:12px 4px}
+.film.fs .ctl{display:flex;position:absolute;left:0;right:0;bottom:0;z-index:3;align-items:center;gap:14px;padding:28px var(--m) max(18px,env(safe-area-inset-bottom));background:linear-gradient(transparent,rgba(0,0,0,.55));color:#f7f5f1;font-size:13px;font-variant-numeric:tabular-nums}
+.film.fs.idle .ctl,.film.fs.idle .x{opacity:0;transition:opacity .5s}
+.film.fs.idle{cursor:none}
+.ctl button{color:#f7f5f1;min-width:44px;min-height:44px;font-size:14px}
+.ctl input{flex:1;accent-color:#f7f5f1;height:28px;margin:0}
+.ctl .tm{min-width:7.5em;text-align:center;opacity:.9}
+body.lock{overflow:hidden}
+.film .fc{position:absolute;left:var(--m);bottom:18px;color:#f7f5f1;font-size:12px;opacity:.85}
+
+/* everyone wall */
+.wall{display:grid;grid-template-columns:repeat(6,1fr);gap:var(--g)}
+.wall .fig figcaption{font-size:11px}
+.wall .ph{aspect-ratio:4/3!important}
+.wall .ph img{height:100%;object-fit:cover;object-position:50% 30%}
+.bleed .fig:only-child .ph{aspect-ratio:auto!important;height:min(100svh,calc(100vw * var(--r)))}
+.bleed .fig:only-child .ph img{height:100%;object-fit:cover;object-position:50% 35%}
+.bleed{gap:6px}
+.row>.film{flex:1}
+
+/* ending */
+.end{display:grid;grid-template-columns:repeat(12,1fr);gap:var(--g);padding:clamp(72px,13vh,150px) 0 16vh;align-items:end}
+.end figure{grid-column:4/10;max-width:calc(86svh * .6667);justify-self:center;width:100%}
+.end .sig{grid-column:1/13;text-align:center;margin-top:8vh}
+.end .sig h3{font-weight:300;font-size:clamp(28px,3.6vw,52px);letter-spacing:-.015em}
+.end .sig p{margin-top:10px;color:var(--soft);font-size:14px}
+.end .sig .from{margin-top:14px;color:var(--ink,inherit);font-style:italic;font-size:clamp(18px,1.6vw,24px);font-weight:300}
+.end .sig button{margin-top:28px;font-style:italic;border-bottom:1px solid var(--line);padding-bottom:2px}
+
+/* gallery view */
+.gv{position:fixed;inset:0;background:var(--paper);z-index:30;overflow-y:auto;padding:70px var(--m) 80px;opacity:0;visibility:hidden;transition:opacity .5s var(--ease),visibility 0s .5s}
+.gv.on{opacity:1;visibility:visible;transition:opacity .5s var(--ease)}
+.gv .gh{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:28px}
+.gv .gh h2{font-weight:300;font-size:clamp(26px,3vw,44px)}
+.gv .gh button{font-style:italic;font-size:14px}
+.gv .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px}
+.gv .grid button{display:block;aspect-ratio:1;overflow:hidden;background:#e9e6e0}
+.gv .grid img{width:100%;height:100%;object-fit:cover;transition:opacity .3s}
+.gv .grid button:hover img{opacity:.82}
+.gv .sec{grid-column:1/-1;font-size:13px;color:var(--soft);padding:22px 0 4px;display:flex;justify-content:space-between}
+.gv .sec:first-child{padding-top:0}
+
+/* viewer */
+.lb{position:fixed;inset:0;background:var(--paper);z-index:40;display:grid;grid-template-rows:auto 1fr auto;opacity:0;visibility:hidden;transition:opacity .35s ease,visibility 0s .35s}
+.lb.on{opacity:1;visibility:visible;transition:opacity .35s ease}
+.lb .lt,.lb .lf{display:flex;justify-content:space-between;padding:18px var(--m);font-size:13px}
+.lb .lf{color:var(--soft)}
+.lb .stage{position:relative;display:grid;place-items:center;padding:0 var(--m);min-height:0}
+.lb img{max-width:100%;max-height:calc(100svh - 120px);width:auto;height:auto;object-fit:contain}
+.lb .prev,.lb .next{position:absolute;top:0;bottom:0;width:40%}
+.lb .prev{left:0;cursor:w-resize}.lb .next{right:0;cursor:e-resize}
+
+@media (max-width:760px){
+  .fig .say{font-size:17px;margin-top:8px}
+  body{font-size:14px}
+  .top nav{gap:14px}
+  .intro{padding-top:12vh}
+  .intro .who{grid-column:1/13;margin-bottom:24px}
+  .intro figure{grid-column:1/13}
+  .intro .note{grid-column:1/13;padding-top:28px}
+  .chap .n{grid-column:1/7}.chap .t{grid-column:7/13}
+  .chap h2{grid-column:1/13;order:3;margin-top:10px}
+  .wall{grid-template-columns:repeat(3,1fr);gap:6px}
+  .row{flex-direction:column;gap:8px;margin-bottom:8px;max-width:none!important}
+  .row>.fig{flex:none!important;width:100%;max-width:none!important}
+  .bleed{gap:8px}
+  .chap{margin:72px 0 20px}
+  .chap h2{font-size:36px}
+  .story{padding:0 12px}
+  .bleed{margin-left:-12px;margin-right:-12px}
+  .top,.foot{padding-left:16px;padding-right:16px}
+  .top nav button{padding:10px 0}
+  .cover .c0{left:5vw;top:15%;width:78vw}
+  .cover .c1{left:7vw;top:46%;width:38vw}
+  .cover .c2{right:5vw;top:37%;width:44vw;z-index:3}
+  .cover .c3,.cover .c4{display:none}
+  .cover h1{font-size:16.5vw}
+  .cover h1 .l1{top:calc(8% + 16px)}
+  .cover h1 .l2{bottom:9%}
+  .cover .date{bottom:calc(9% + 18vw);font-size:11px}
+  .end{padding-top:72px}
+  .fig figcaption{display:none}
+  .row.solo>.fig{max-width:100%!important}
+  .end figure{grid-column:2/12}
+  .film video{aspect-ratio:4/5}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  .rv,.cover figure>.in,.cover h1 .ln>span,.cover .date{opacity:1!important;transform:none!important}
+  .fig img{opacity:1}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <span class="mark">Mohammed’s Wedding</span>
+  <nav><button data-open-gallery>All photographs</button></nav>
+</header>
+<footer class="foot">
+  <i id="footL">22 December 2026</i>
+  <span class="where"><span id="chapName">The night</span><span class="num" id="chapNum">00</span></span>
+</footer>
+
+<section class="cover" id="cover"></section>
+<section class="intro" id="intro"></section>
+<main class="story" id="story"></main>
+
+<div class="gv" id="gv" aria-hidden="true">
+  <div class="gh"><h2>All photographs</h2><button data-close-gallery>Back to the story</button></div>
+  <div class="grid" id="gvGrid"></div>
+</div>
+<div class="lb" id="lb" aria-hidden="true">
+  <div class="lt"><span id="lbCount"></span><button id="lbClose">Close</button></div>
+  <div class="stage"><img id="lbImg" alt=""><button class="prev" aria-label="Previous"></button><button class="next" aria-label="Next"></button></div>
+  <div class="lf"><span id="lbChap"></span><span id="lbTime"></span></div>
+</div>
+
+<script>
+const DATA = {"title": "Mohammed's Wedding", "date": "2026-12-22", "photos": [{"f": "DSC00513.jpg", "chapter": "Arrivals", "w": 6336, "h": 9504, "time": "19:57"}, {"f": "DSC00523.jpg", "chapter": "Arrivals", "w": 8785, "h": 5857, "time": "19:58"}, {"f": "DSC00616.jpg", "chapter": "With the guests", "w": 9504, "h": 6336, "time": "20:14"}, {"f": "DSC00626.jpg", "chapter": "The groom", "w": 5332, "h": 7998, "time": "20:15"}, {"f": "DSC00645.jpg", "chapter": "Close friends & family", "w": 9504, "h": 6336, "time": "20:16"}, {"f": "DSC00655.jpg", "chapter": "Close friends & family", "w": 6336, "h": 9504, "time": "20:16"}, {"f": "DSC00662.jpg", "chapter": "With the guests", "w": 9504, "h": 6336, "time": "20:17"}, {"f": "DSC00667.jpg", "chapter": "Close friends & family", "w": 9504, "h": 6336, "time": "20:17"}, {"f": "DSC00675.jpg", "chapter": "Close friends & family", "w": 9058, "h": 6039, "time": "20:18"}, {"f": "DSC00678.jpg", "chapter": "Close friends & family", "w": 5923, "h": 8885, "time": "20:18"}, {"f": "DSC00691.jpg", "chapter": "Close friends & family", "w": 9047, "h": 6031, "time": "20:20"}, {"f": "DSC00693.jpg", "chapter": "With the guests", "w": 9504, "h": 6336, "time": "20:20"}, {"f": "DSC00705.jpg", "chapter": "Close friends & family", "w": 9504, "h": 6336, "time": "20:21"}, {"f": "DSC00708.jpg", "chapter": "With the guests", "w": 9504, "h": 6336, "time": "20:21"}, {"f": "DSC00711.jpg", "chapter": "Close friends & family", "w": 8266, "h": 5511, "time": "20:21"}, {"f": "DSC00724.jpg", "chapter": "With the guests", "w": 7797, "h": 5198, "time": "20:22"}, {"f": "DSC00728.jpg", "chapter": "With the guests", "w": 8701, "h": 5801, "time": "20:22"}, {"f": "DSC00736.jpg", "chapter": "With the guests", "w": 8316, "h": 5544, "time": "20:23"}, {"f": "DSC00741.jpg", "chapter": "Close friends & family", "w": 9504, "h": 6336, "time": "20:23"}, {"f": "DSC00760.jpg", "chapter": "The groom", "w": 5683, "h": 8525, "time": "20:24"}, {"f": "DSC00768.jpg", "chapter": "With the guests", "w": 6336, "h": 4224, "time": "20:25"}, {"f": "DSC00786.jpg", "chapter": "Close friends & family", "w": 4703, "h": 7055, "time": "20:25"}, {"f": "DSC00803.jpg", "chapter": "The groom", "w": 5767, "h": 8650, "time": "20:26"}, {"f": "DSC00809.jpg", "chapter": "The groom", "w": 5901, "h": 8851, "time": "20:27"}, {"f": "DSC00815.jpg", "chapter": "Arrivals", "w": 9504, "h": 6336, "time": "20:33"}, {"f": "DSC00820.jpg", "chapter": "Arrivals", "w": 6336, "h": 9504, "time": "20:33"}, {"f": "DSC00824.jpg", "chapter": "The groom", "w": 4719, "h": 7078, "time": "20:33"}, {"f": "DSC00843.jpg", "chapter": "Close friends & family", "w": 5817, "h": 8726, "time": "20:45"}, {"f": "DSC00845.jpg", "chapter": "Close friends & family", "w": 8199, "h": 5466, "time": "20:45"}, {"f": "DSC00851.jpg", "chapter": "Close friends & family", "w": 9504, "h": 6336, "time": "20:48"}, {"f": "DSC00856.jpg", "chapter": "The groom", "w": 6336, "h": 9504, "time": "20:48"}, {"f": "DSC00859.jpg", "chapter": "The groom", "w": 6336, "h": 9504, "time": "20:48"}, {"f": "DSC00870.jpg", "chapter": "Welcoming the guests", "w": 5789, "h": 8684, "time": "20:49"}, {"f": "DSC00881.jpg", "chapter": "With Agha Jaan", "w": 4596, "h": 6894, "time": "20:49"}, {"f": "DSC00888.jpg", "chapter": "With Agha Jaan", "w": 4384, "h": 6576, "time": "20:49"}, {"f": "DSC00897.jpg", "chapter": "Welcoming the guests", "w": 6336, "h": 9504, "time": "20:50"}, {"f": "DSC00904.jpg", "chapter": "Welcoming the guests", "w": 6336, "h": 9504, "time": "20:50"}, {"f": "DSC00912.jpg", "chapter": "Welcoming the guests", "w": 6336, "h": 9504, "time": "20:51"}, {"f": "DSC00924.jpg", "chapter": "Welcoming the guests", "w": 5365, "h": 8048, "time": "20:51"}, {"f": "DSC00942.jpg", "chapter": "The groom", "w": 4406, "h": 6609, "time": "20:52"}, {"f": "DSC00945.jpg", "chapter": "The groom", "w": 6336, "h": 9504, "time": "20:52"}, {"f": "DSC00978.jpg", "chapter": "On stage", "w": 6877, "h": 4585, "time": "21:02"}, {"f": "DSC00980.jpg", "chapter": "On stage", "w": 5622, "h": 8433, "time": "21:02"}, {"f": "DSC00988.jpg", "chapter": "On stage", "w": 4456, "h": 6684, "time": "21:22"}, {"f": "DSC00991.jpg", "chapter": "On stage", "w": 4083, "h": 6124, "time": "21:22"}, {"f": "DSC01004.jpg", "chapter": "On stage", "w": 6659, "h": 4439, "time": "21:23"}, {"f": "DSC01019.jpg", "chapter": "Hosat", "w": 5210, "h": 7815, "time": "21:25"}, {"f": "DSC01036.jpg", "chapter": "Hosat", "w": 5599, "h": 8399, "time": "21:27"}, {"f": "DSC01046.jpg", "chapter": "Hosat", "w": 9504, "h": 6336, "time": "21:27"}, {"f": "DSC01052.jpg", "chapter": "Hosat", "w": 5465, "h": 8198, "time": "21:30"}, {"f": "DSC01064.jpg", "chapter": "Hosat", "w": 5605, "h": 8408, "time": "21:32"}, {"f": "DSC01069.jpg", "chapter": "Hosat", "w": 5750, "h": 8625, "time": "21:32"}, {"f": "DSC01081.jpg", "chapter": "Hosat", "w": 6336, "h": 9504, "time": "21:33"}, {"f": "DSC01085.jpg", "chapter": "Hosat", "w": 4651, "h": 6977, "time": "21:33"}, {"f": "DSC01094.jpg", "chapter": "Hosat", "w": 5533, "h": 8299, "time": "21:34"}, {"f": "DSC01097.jpg", "chapter": "Hosat", "w": 4517, "h": 6776, "time": "21:34"}, {"f": "DSC01102.jpg", "chapter": "Hosat", "w": 3715, "h": 5572, "time": "21:34"}, {"f": "DSC01118.jpg", "chapter": "Hosat", "w": 6336, "h": 9504, "time": "21:36"}, {"f": "DSC01129.jpg", "chapter": "Hosat", "w": 2127, "h": 3190, "time": "21:36"}, {"f": "DSC01141.jpg", "chapter": "Hosat", "w": 5276, "h": 7914, "time": "21:37"}, {"f": "DSC01154.jpg", "chapter": "Hosat", "w": 8779, "h": 5853, "time": "21:37"}, {"f": "DSC01199.jpg", "chapter": "Welcoming the guests", "w": 4880, "h": 7320, "time": "21:38"}, {"f": "DSC01204.jpg", "chapter": "Hosat", "w": 5276, "h": 7914, "time": "21:39"}, {"f": "DSC01214.jpg", "chapter": "Hosat", "w": 4194, "h": 6291, "time": "21:40"}, {"f": "DSC01224.jpg", "chapter": "With the guests", "w": 9504, "h": 6336, "time": "21:44"}, {"f": "DSC01231.jpg", "chapter": "With the guests", "w": 8701, "h": 5801, "time": "21:45"}, {"f": "DSC01238.jpg", "chapter": "With the guests", "w": 9504, "h": 6336, "time": "21:45"}, {"f": "DSC01241.jpg", "chapter": "With the guests", "w": 9504, "h": 6336, "time": "21:45"}, {"f": "DSC01245.jpg", "chapter": "Close friends & family", "w": 8589, "h": 5726, "time": "21:46"}, {"f": "DSC01251.jpg", "chapter": "With the guests", "w": 9504, "h": 6336, "time": "21:46"}, {"f": "DSC01257.jpg", "chapter": "With the guests", "w": 9504, "h": 6336, "time": "21:47"}, {"f": "DSC01263.jpg", "chapter": "With the guests", "w": 5315, "h": 7972, "time": "21:47"}, {"f": "DSC01265.jpg", "chapter": "With the guests", "w": 6336, "h": 9504, "time": "21:47"}, {"f": "DSC01270.jpg", "chapter": "Close friends & family", "w": 9504, "h": 6336, "time": "21:48"}, {"f": "DSC01277.jpg", "chapter": "Close friends & family", "w": 9348, "h": 6232, "time": "21:48"}, {"f": "DSC01281.jpg", "chapter": "Close friends & family", "w": 9504, "h": 6336, "time": "21:49"}, {"f": "DSC01287.jpg", "chapter": "With the guests", "w": 9504, "h": 6336, "time": "21:50"}, {"f": "DSC01294.jpg", "chapter": "Close friends & family", "w": 9504, "h": 6336, "time": "21:52"}, {"f": "DSC01302.jpg", "chapter": "Close friends & family", "w": 7379, "h": 4919, "time": "21:53"}, {"f": "DSC01305.jpg", "chapter": "Close friends & family", "w": 8734, "h": 5823, "time": "21:53"}, {"f": "DSC01311.jpg", "chapter": "With the guests", "w": 9504, "h": 6336, "time": "21:53"}, {"f": "DSC01317.jpg", "chapter": "Close friends & family", "w": 8890, "h": 5927, "time": "21:53"}, {"f": "DSC01319.jpg", "chapter": "Close friends & family", "w": 6085, "h": 9127, "time": "21:53"}, {"f": "DSC01326.jpg", "chapter": "Close friends & family", "w": 8333, "h": 5555, "time": "21:56"}, {"f": "DSC01327.jpg", "chapter": "Close friends & family", "w": 9504, "h": 6336, "time": "21:56"}, {"f": "DSC01337.jpg", "chapter": "Close friends & family", "w": 9247, "h": 6165, "time": "21:58"}, {"f": "DSC01339.jpg", "chapter": "Close friends & family", "w": 9247, "h": 6165, "time": "21:58"}, {"f": "DSC01364.jpg", "chapter": "The groom", "w": 4239, "h": 6358, "time": "21:59"}, {"f": "DSC01367.jpg", "chapter": "The groom", "w": 6336, "h": 9504, "time": "22:00"}, {"f": "DSC01406.jpg", "chapter": "The groom", "w": 6336, "h": 9504, "time": "22:01"}, {"f": "DSC01420.jpg", "chapter": "With Agha Jaan", "w": 8913, "h": 5942, "time": "22:02"}, {"f": "DSC01425.jpg", "chapter": "With Agha Jaan", "w": 6336, "h": 9504, "time": "22:02"}, {"f": "DSC01427.jpg", "chapter": "With Agha Jaan", "w": 8734, "h": 5823, "time": "22:02"}, {"f": "DSC01432.jpg", "chapter": "With Agha Jaan", "w": 7842, "h": 5228, "time": "22:02"}, {"f": "DSC01436.jpg", "chapter": "With the guests", "w": 9136, "h": 6091, "time": "22:27"}, {"f": "DSC01442.jpg", "chapter": "With the guests", "w": 9504, "h": 6336, "time": "22:28"}, {"f": "DSC01449.jpg", "chapter": "With the guests", "w": 9504, "h": 6336, "time": "22:28"}, {"f": "DSC01452.jpg", "chapter": "With the guests", "w": 9504, "h": 6336, "time": "22:29"}, {"f": "DSC01459.jpg", "chapter": "With the guests", "w": 9504, "h": 6336, "time": "22:29"}, {"f": "DSC01463.jpg", "chapter": "With the guests", "w": 9504, "h": 6336, "time": "22:30"}, {"f": "DSC01470.jpg", "chapter": "Close friends & family", "w": 9504, "h": 6336, "time": "22:30"}, {"f": "DSC01472.jpg", "chapter": "Close friends & family", "w": 9504, "h": 6336, "time": "22:31"}, {"f": "DSC01487.jpg", "chapter": "With the guests", "w": 9225, "h": 6150, "time": "22:33"}, {"f": "DSC01494.jpg", "chapter": "With the guests", "w": 9504, "h": 6336, "time": "22:35"}, {"f": "DSC01498.jpg", "chapter": "With the guests", "w": 9504, "h": 6336, "time": "22:35"}, {"f": "DSC01501.jpg", "chapter": "Close friends & family", "w": 8232, "h": 5488, "time": "22:36"}, {"f": "DSC01509.jpg", "chapter": "With the guests", "w": 9504, "h": 6336, "time": "22:37"}, {"f": "DSC01515.jpg", "chapter": "Close friends & family", "w": 9504, "h": 6336, "time": "22:38"}, {"f": "DSC01523.jpg", "chapter": "With the guests", "w": 9504, "h": 6336, "time": "22:39"}, {"f": "DSC01531.jpg", "chapter": "Close friends & family", "w": 9504, "h": 6336, "time": "22:39"}, {"f": "DSC01535.jpg", "chapter": "Close friends & family", "w": 9504, "h": 6336, "time": "22:39"}, {"f": "DSC01539.jpg", "chapter": "Close friends & family", "w": 8824, "h": 5883, "time": "22:40"}, {"f": "DSC01543.jpg", "chapter": "With the guests", "w": 9504, "h": 6336, "time": "22:40"}, {"f": "DSC01547.jpg", "chapter": "Close friends & family", "w": 9504, "h": 6336, "time": "22:41"}, {"f": "DSC01551.jpg", "chapter": "With the guests", "w": 9504, "h": 6336, "time": "22:42"}], "videos": [{"f": "C0265.mp4", "poster": "C0265.jpg"}, {"f": "C0266.mp4", "poster": "C0266.jpg"}, {"f": "C0268.mp4", "poster": "C0268.jpg"}, {"f": "C0269.mp4", "poster": "C0269.jpg"}], "notes": "photo sizes are original pixel dims; p/ = 2048px web version, t/ = 720px thumb; v/ = 1080p mp4 + poster jpg. time = camera clock HH:MM (24h), already in shooting order by filename."};
+const SEQ = [{"chap": "Arrivals", "t": "7:57 pm"}, {"items": [["00815", "1/8"], ["00820", "9/12", "18vh"]], "cls": "pair", "bleed": false}, {"chap": "The groom", "t": "8:15 pm"}, {"items": [["00803", "2/8"], ["00809", "10/13", null, "sm"]], "cls": "lr", "bleed": false}, {"items": [["00856", "1/6"], ["00859", "7/12", "14vh"]], "cls": "pair keep", "bleed": false}, {"items": [["00824", ""], ["00626", ""]], "cls": "", "bleed": false}, {"items": [["01364", "2/6"], ["01367", "7/11", "8vh"]], "cls": "pair keep", "bleed": false}, {"chap": "Agha Jaan arrives", "t": "8:49 pm"}, {"items": [["00870", "3/9"]], "cls": "solo-p", "bleed": false}, {"items": [["00881", "1/6"], ["00888", "8/13", "20vh"]], "cls": "pair", "bleed": false}, {"items": [["00904", "1/7"], ["00924", "9/12", null, "sm"]], "cls": "lr", "bleed": false}, {"items": [["00897", "2/6"], ["00912", "7/11"]], "cls": "pair keep", "bleed": false}, {"chap": "On stage", "t": "8:52 pm"}, {"items": [["00942", "1/6"], ["00945", "8/12", "16vh"]], "cls": "pair", "bleed": false}, {"items": [["00978", "1/13"]], "cls": "", "bleed": true}, {"items": [["00980", "5/9"]], "cls": "solo-p", "bleed": false}, {"items": [["00988", "2/7"], ["00991", "8/12", "12vh"]], "cls": "pair", "bleed": false}, {"items": [["01004", "1/9"], ["01199", "10/13", null, "sm"]], "cls": "lr", "bleed": false}, {"chap": "Hosat", "t": "9:25 pm"}, {"film": "C0265", "cap": "Film 1"}, {"items": [["01019", "1/6"], ["01036", "7/12", "18vh"]], "cls": "pair", "bleed": false}, {"items": [["01046", "2/12"]], "cls": "", "bleed": false}, {"items": [["01052", "1/5"], ["01064", "5/9"], ["01069", "9/13"]], "cls": "tri", "bleed": false}, {"film": "C0266", "cap": "Film 2"}, {"items": [["01094", "1/5"], ["01097", "5/9"], ["01102", "9/13"]], "cls": "tri", "bleed": true}, {"items": [["01081", "1/6"], ["01085", "8/12", "10vh"]], "cls": "pair", "bleed": false}, {"film": "C0268", "cap": "Film 3"}, {"items": [["01118", "2/7"], ["01141", "8/13", "16vh"]], "cls": "pair", "bleed": false}, {"items": [["01154", "1/13"]], "cls": "", "bleed": true}, {"items": [["01204", "3/7"], ["01214", "8/12"]], "cls": "pair keep", "bleed": false}, {"film": "C0269", "cap": "Film 4"}, {"chap": "Close family & friends", "t": "34 photographs"}, {"items": [["00645", ""]], "cls": "collage", "bleed": true}, {"items": [["00655", ""], ["00667", ""]], "cls": "collage", "bleed": true}, {"items": [["00675", ""], ["00678", ""], ["00691", ""]], "cls": "collage", "bleed": true}, {"items": [["00705", ""], ["00711", ""]], "cls": "collage", "bleed": true}, {"items": [["00741", ""]], "cls": "collage", "bleed": true}, {"items": [["00786", ""], ["00843", ""]], "cls": "collage", "bleed": true}, {"items": [["00845", ""], ["00851", ""], ["01245", ""]], "cls": "collage", "bleed": true}, {"items": [["01270", ""], ["01277", ""]], "cls": "collage", "bleed": true}, {"items": [["01281", ""]], "cls": "collage", "bleed": true}, {"items": [["01294", ""], ["01302", ""]], "cls": "collage", "bleed": true}, {"items": [["01305", ""], ["01317", ""], ["01319", ""]], "cls": "collage", "bleed": true}, {"items": [["01326", ""], ["01327", ""]], "cls": "collage", "bleed": true}, {"items": [["01337", ""]], "cls": "collage", "bleed": true}, {"items": [["01339", ""], ["01470", ""]], "cls": "collage", "bleed": true}, {"items": [["01472", ""], ["01501", ""], ["01515", ""]], "cls": "collage", "bleed": true}, {"items": [["01531", ""], ["01535", ""]], "cls": "collage", "bleed": true}, {"items": [["01539", ""]], "cls": "collage", "bleed": true}, {"items": [["01547", ""]], "cls": "collage", "bleed": true}, {"chap": "Everyone who came", "t": "34 photographs"}, {"wall": ["00523", "00616", "00662", "00693", "00708", "00724", "00728", "00736", "00760", "00768", "01129", "01224", "01231", "01238", "01241", "01251", "01257", "01263", "01265", "01287", "01311", "01436", "01442", "01449", "01452", "01459", "01463", "01487", "01494", "01498", "01509", "01523", "01543", "01551"]}, {"chap": "Agha Jaan", "t": "10:02 pm"}, {"items": [["01420", "1/7"], ["01425", "8/12"]], "cls": "pair keep", "bleed": false}, {"items": [["01427", "4/10"]], "cls": "", "bleed": false}, {"items": [["01432", "1/13"]], "cls": "", "bleed": true}];
+const PARTS = {"C0265": [{"f": "C0265_0.mp4", "d": 17.22}, {"f": "C0265_1.mp4", "d": 17.22}, {"f": "C0265_2.mp4", "d": 17.2}], "C0266": [{"f": "C0266_0.mp4", "d": 18.79}, {"f": "C0266_1.mp4", "d": 18.79}, {"f": "C0266_2.mp4", "d": 18.79}, {"f": "C0266_3.mp4", "d": 18.78}], "C0268": [{"f": "C0268_0.mp4", "d": 18.22}, {"f": "C0268_1.mp4", "d": 18.22}, {"f": "C0268_2.mp4", "d": 18.2}], "C0269": [{"f": "C0269_0.mp4", "d": 13.55}, {"f": "C0269_1.mp4", "d": 13.54}]};
+const P = {}; DATA.photos.forEach(p => P[p.f.slice(3,8)] = p);
+const $ = s => document.querySelector(s);
+const el = (t, c, h) => { const e = document.createElement(t); if (c) e.className = c; if (h != null) e.innerHTML = h; return e; };
+
+/* every photo in story order first, then the rest by time, for the viewer */
+const order = []; const seen = new Set();
+function use(id){ if(!seen.has(id)){ seen.add(id); order.push(id); } }
+
+function img(id, big){
+  const p = P[id];
+  const i = new Image();
+  i.alt = ''; i.decoding = 'async'; i.width = p.w; i.height = p.h;
+  i.dataset.f = p.f; if (big) i.dataset.big = 1;
+  return i;
+}
+let figN = 0, chapNo = 0;
+const CAPS = {'00942': 'My brother thinking, “What have I done?”', '00945': 'Shoot, it’s too late now.', '01046': 'Mohammed’s thoughts: “Whose kid is this?”', '01094': 'Mohammed’s thoughts: “Ooh, this is fun.”', '01154': '“YEEEHAAW”', '01302': 'My first true love.'};
+function fig(id, col, opts={}){
+  use(id);
+  const p = P[id];
+  const f = el('figure', 'fig rv');
+  if (opts.flex) f.style.flex = `${(p.w/p.h).toFixed(4)} 1 0%`;
+  if (opts.solo) { f.style.maxWidth = `calc(88svh * ${(p.w/p.h).toFixed(4)})`; f.style.width = '100%'; }
+  if (opts.intro) { f.style.maxWidth = `calc(80svh * ${(p.w/p.h).toFixed(4)})`; f.style.width = '100%'; }
+  const ph = el('div', 'ph'); ph.style.aspectRatio = p.w + '/' + p.h; ph.style.setProperty('--r', (p.h/p.w).toFixed(4));
+  ph.appendChild(img(id, opts.big !== false));
+  f.appendChild(ph);
+  figN++;
+  if (!opts.nocap) f.appendChild(el('figcaption', '', `<span>${chapNo}.${figN}</span><i>${p.time}</i>`));
+  if (CAPS[id]) f.appendChild(el('p', 'say', CAPS[id]));
+  f.dataset.id = id;
+  f.addEventListener('click', () => openLB(id));
+  return f;
+}
+
+/* cover */
+const cover = $('#cover');
+[['01432',.06],['00803',.16],['01097',.24],['00942',.32],['00513',.1]].forEach(([id, sp], k) => {
+  const p = P[id], f = el('figure', 'c' + k), w = el('div', 'in');
+  const i = img(id, false); i.src = 'p/' + p.f; delete i.dataset.f; delete i.dataset.big;
+  w.appendChild(i); f.appendChild(w); f.dataset.speed = sp;
+  f.addEventListener('click', () => openLB(id));
+  cover.appendChild(f);
+});
+cover.appendChild(el('div', 'name', `<h1><span class="ln l1"><span>Mohammed’s</span></span><span class="ln l2"><span>Wedding</span></span></h1><p class="date">22 . 12 . 2026</p>`));
+
+/* intro */
+const intro = $('#intro');
+intro.appendChild(el('div', 'who', `Mohammed's wedding<i>22 December 2026</i><i>7:57 to 10:42 pm</i>`));
+chapNo = 0; figN = 0;
+const introFig = fig('00513', null, {intro:true}); intro.appendChild(introFig);
+intro.appendChild(el('div', 'note', `<p class="bism" lang="ar">بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</p><p class="cg">Congratulations, Mohammed.</p><p>May Allah keep you and your family happy and healthy in the service of the Ahlulbayt.</p>`));
+
+/* story */
+const story = $('#story');
+const chapters = [];
+SEQ.forEach(r => {
+  if (r.chap){
+    chapNo++; figN = 0;
+    const c = el('div', 'chap rv', `<span class="n">${String(chapNo).padStart(2,'0')}</span><h2>${r.chap}</h2><span class="t">${r.t||''}</span>`);
+    c.dataset.chap = r.chap; c.dataset.no = chapNo;
+    story.appendChild(c); chapters.push(c); return;
+  }
+  if (r.film){
+    const w = el('div', 'row bleed rv');
+    const fm = el('div', 'film');
+    fm.dataset.film = r.film;
+    fm.innerHTML = `<video muted playsinline preload="none" poster="v/${r.film}.jpg"></video><video class="off" muted playsinline preload="none"></video><span class="fc">${r.cap||''}</span><button class="snd">Watch with sound</button><button class="x">Close</button><div class="ctl"><button class="pp">Pause</button><span class="tm"><span class="cur">0:00</span> / <span class="dur">0:00</span></span><input type="range" min="0" max="1000" value="0" step="1" aria-label="Seek"><button class="mu">Mute</button></div>`;
+    fm.style.gridColumn = '1/13';
+    w.appendChild(fm); story.appendChild(w); return;
+  }
+  if (r.wall){
+    const w = el('div', 'wall');
+    r.wall.forEach(id => { const f = fig(id, null, {big:false}); w.appendChild(f); });
+    story.appendChild(w); return;
+  }
+  const n = r.items.length;
+  const row = el('div', 'row' + (n === 1 && !r.bleed ? ' solo' : ''));
+  if (r.bleed) row.classList.add('bleed');
+  r.items.forEach(it => row.appendChild(fig(it[0], null, {flex: n > 1 || r.bleed, solo: n === 1 && !r.bleed, bleed: r.bleed})));
+  if (n > 1 && !r.bleed){
+    const sum = r.items.reduce((s, it) => s + P[it[0]].w / P[it[0]].h, 0);
+    row.style.maxWidth = `calc(84svh * ${sum.toFixed(4)} + ${n-1} * var(--g))`; row.style.marginLeft = row.style.marginRight = 'auto';
+  }
+  story.appendChild(row);
+});
+
+/* ending */
+const end = el('section', 'end');
+chapNo++; figN = 0;
+const ef = fig('01406', null, {nocap:true}); end.appendChild(ef);
+end.appendChild(el('div', 'sig', `<h3>Mabrook, Mohammed.</h3><p class="from">With love, Kazim</p><p>22 December 2026</p><button data-open-gallery>See all ${DATA.photos.length} photographs</button>`));
+story.appendChild(end);
+
+/* rest of photos join the viewer order */
+DATA.photos.forEach(p => use(p.f.slice(3,8)));
+
+/* two stages: small version early (wide margin), sharp version when close */
+const small = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return;
+  const i = e.target; small.unobserve(i);
+  i.onload = () => { i.classList.add('ld'); if (i.dataset.big) sharp.observe(i); };
+  i.src = 't/' + i.dataset.f;
+}), {rootMargin: '4000px 0px'});
+const sharp = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return;
+  const i = e.target; sharp.unobserve(i);
+  const hi = new Image(); hi.decoding = 'async';
+  hi.onload = () => { i.onload = null; i.src = hi.src; };
+  hi.src = 'p/' + i.dataset.f;
+}), {rootMargin: '1400px 0px'});
+document.querySelectorAll('img[data-f]').forEach(i => small.observe(i));
+
+/* reveals */
+const rio = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting){ e.target.classList.add('in'); rio.unobserve(e.target); } }), {rootMargin: '0px 0px -8% 0px'});
+document.querySelectorAll('.rv').forEach(n => rio.observe(n));
+
+/* chapter in footer: the last heading above 40% of the screen */
+function setChap(){
+  let c = null;
+  for (const h of chapters){ if (h.getBoundingClientRect().top < innerHeight * .4) c = h; else break; }
+  $('#chapName').textContent = c ? c.dataset.chap : 'The night';
+  $('#chapNum').textContent = c ? String(c.dataset.no).padStart(2,'0') : '00';
+}
+addEventListener('scroll', () => requestAnimationFrame(setChap), {passive:true});
+
+/* films: each film is a few parts played back to back as one timeline */
+const fmt = s => { s = Math.max(0, Math.floor(s)); return Math.floor(s/60) + ':' + String(s%60).padStart(2,'0'); };
+let fsFilm = null;
+const films = [...document.querySelectorAll('.film')].map(fm => {
+  const [a, b] = fm.querySelectorAll('video');
+  const info = PARTS[fm.dataset.film];
+  const F = {fm, parts: info.map(p => 'v2/' + p.f), lens: info.map(p => p.d), i: 0, cur: a, nxt: b, on: false, sound: false};
+  F.starts = F.lens.map((_, k) => F.lens.slice(0, k).reduce((x, y) => x + y, 0));
+  F.total = F.lens.reduce((x, y) => x + y, 0);
+  const range = fm.querySelector('input'), curEl = fm.querySelector('.cur'), pp = fm.querySelector('.pp'), mu = fm.querySelector('.mu');
+  fm.querySelector('.dur').textContent = fmt(F.total);
+  F.load = (v, k) => { if (v.dataset.k != k){ v.src = F.parts[k]; v.dataset.k = k; v.preload = 'auto'; v.load(); } };
+  F.queueNext = () => { if (F.parts.length > 1) F.load(F.nxt, (F.i + 1) % F.parts.length); };
+  F.play = () => { F.on = true; F.load(F.cur, F.i); F.cur.muted = !F.sound; F.cur.play().catch(()=>{}); F.queueNext(); pp.textContent = 'Pause'; };
+  F.pause = () => { F.on = false; a.pause(); b.pause(); pp.textContent = 'Play'; };
+  F.show = v => { if (v !== F.cur){ const old = F.cur; F.cur = v; F.nxt = old; } F.cur.classList.remove('off'); F.nxt.classList.add('off'); F.nxt.pause(); };
+  F.seek = t => {
+    t = Math.min(Math.max(0, t), F.total - .05);
+    let k = F.starts.length - 1; while (k > 0 && F.starts[k] > t) k--;
+    const off = t - F.starts[k]; F.i = k;
+    const v = F.cur.dataset.k == k ? F.cur : F.nxt.dataset.k == k ? F.nxt : F.cur;
+    F.load(v, k); F.show(v);
+    const go = () => { v.currentTime = off; if (F.on){ v.muted = !F.sound; v.play().catch(()=>{}); } };
+    v.readyState >= 1 ? go() : v.addEventListener('loadedmetadata', go, {once: true});
+    F.queueNext();
+  };
+  const ended = v => { if (v !== F.cur) return;
+    F.i = (F.i + 1) % F.parts.length;
+    if (F.parts.length === 1){ v.currentTime = 0; if (F.on) v.play().catch(()=>{}); return; }
+    const n = F.nxt; F.load(n, F.i); n.currentTime = 0; n.muted = !F.sound;
+    if (F.on) n.play().catch(()=>{});
+    F.show(n); F.queueNext();
+  };
+  let dragging = false;
+  [a, b].forEach(v => {
+    v.addEventListener('ended', () => ended(v));
+    v.addEventListener('timeupdate', () => { if (v !== F.cur || dragging) return; const g = F.starts[F.i] + v.currentTime; range.value = Math.round(g / F.total * 1000); curEl.textContent = fmt(g); });
+  });
+  range.addEventListener('input', () => { dragging = true; curEl.textContent = fmt(range.value / 1000 * F.total); });
+  range.addEventListener('change', () => { dragging = false; F.seek(range.value / 1000 * F.total); });
+  pp.addEventListener('click', e => { e.stopPropagation(); F.on ? F.pause() : F.play(); wake(); });
+  mu.addEventListener('click', e => { e.stopPropagation(); F.sound = !F.sound; F.cur.muted = !F.sound; mu.textContent = F.sound ? 'Mute' : 'Sound'; wake(); });
+  let idleT;
+  const wake = () => { fm.classList.remove('idle'); clearTimeout(idleT); idleT = setTimeout(() => { if (F.on && fsFilm === F) fm.classList.add('idle'); }, 2600); };
+  F.wake = wake;
+  fm.addEventListener('pointermove', () => { if (fsFilm === F) wake(); });
+  fm.addEventListener('click', e => {
+    if (e.target.closest('.ctl')) return;
+    if (e.target.closest('.x')){ e.stopPropagation(); closeFS(); return; }
+    if (fsFilm === F){ if (fm.classList.contains('idle')) wake(); else { F.on ? F.pause() : F.play(); wake(); } return; }
+    openFS(F);
+  });
+  return F;
+});
+function openFS(F){
+  films.forEach(o => { if (o !== F) o.pause(); });
+  fsFilm = F; F.fm.classList.add('fs'); document.body.classList.add('lock');
+  F.sound = true; F.fm.querySelector('.mu').textContent = 'Mute';
+  F.seek(0); F.play(); F.wake();
+  const r = F.fm.requestFullscreen || F.fm.webkitRequestFullscreen;
+  if (r) Promise.resolve(r.call(F.fm)).then(() => screen.orientation && screen.orientation.lock && screen.orientation.lock('landscape').catch(()=>{})).catch(()=>{});
+}
+function closeFS(){
+  const F = fsFilm; if (!F) return;
+  fsFilm = null; F.fm.classList.remove('fs', 'idle'); document.body.classList.remove('lock');
+  F.sound = false; F.cur.muted = true;
+  if (document.fullscreenElement || document.webkitFullscreenElement) (document.exitFullscreen || document.webkitExitFullscreen).call(document).catch?.(()=>{});
+  F.fm.scrollIntoView({block: 'center'});
+}
+document.addEventListener('fullscreenchange', () => { if (!document.fullscreenElement && fsFilm) closeFS(); });
+document.addEventListener('keydown', e => {
+  if (!fsFilm) return;
+  if (e.key === 'Escape') closeFS();
+  else if (e.key === ' '){ e.preventDefault(); fsFilm.on ? fsFilm.pause() : fsFilm.play(); fsFilm.wake(); }
+  else if (e.key === 'ArrowRight' || e.key === 'ArrowLeft'){ const g = fsFilm.starts[fsFilm.i] + fsFilm.cur.currentTime; fsFilm.seek(g + (e.key === 'ArrowRight' ? 5 : -5)); fsFilm.wake(); }
+}, true);
+const vio = new IntersectionObserver(es => es.forEach(e => {
+  const F = films.find(f => f.fm === e.target); if (fsFilm) return;
+  if (e.isIntersecting && e.intersectionRatio > .45){ films.forEach(o => { if (o !== F) o.pause(); }); F.play(); }
+  else F.pause();
+}), {threshold: [0, .45, .8]});
+films.forEach(F => vio.observe(F.fm));
+
+/* cover parallax */
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const cfigs = [...cover.querySelectorAll('figure')];
+let tick = false;
+addEventListener('scroll', () => {
+  if (reduce || tick) return; tick = true;
+  requestAnimationFrame(() => {
+    const y = scrollY;
+    if (y < innerHeight * 1.2) cfigs.forEach(f => f.style.transform = `translateY(${-y * f.dataset.speed}px)`);
+    tick = false;
+  });
+}, {passive: true});
+
+/* gallery view, grouped by chapter in time order */
+const gv = $('#gv'), grid = $('#gvGrid');
+const byChap = {};
+DATA.photos.forEach(p => (byChap[p.chapter] = byChap[p.chapter] || []).push(p));
+Object.keys(byChap).sort((a,b) => byChap[a][0].time.localeCompare(byChap[b][0].time)).forEach(k => {
+  grid.appendChild(el('div', 'sec', `<span>${k}</span><span>${byChap[k].length}</span>`));
+  byChap[k].forEach(p => {
+    const b = el('button'); const i = new Image(); i.loading = 'lazy'; i.alt = ''; i.src = 't/' + p.f; b.appendChild(i);
+    b.addEventListener('click', () => openLB(p.f.slice(3,8))); grid.appendChild(b);
+  });
+});
+document.querySelectorAll('[data-open-gallery]').forEach(b => b.addEventListener('click', () => { gv.classList.add('on'); gv.setAttribute('aria-hidden','false'); }));
+document.querySelectorAll('[data-close-gallery]').forEach(b => b.addEventListener('click', () => { gv.classList.remove('on'); gv.setAttribute('aria-hidden','true'); }));
+
+/* viewer */
+const lb = $('#lb'), lbImg = $('#lbImg'); let cur = 0;
+function show(k){
+  cur = (k + order.length) % order.length;
+  const p = P[order[cur]];
+  lbImg.src = 'p/' + p.f;
+  $('#lbCount').textContent = `${cur+1} / ${order.length}`;
+  $('#lbChap').textContent = p.chapter; $('#lbTime').textContent = p.time;
+  [1,-1].forEach(d => { const q = P[order[(cur+d+order.length)%order.length]]; new Image().src = 'p/' + q.f; });
+}
+function openLB(id){ show(order.indexOf(id)); lb.classList.add('on'); lb.setAttribute('aria-hidden','false'); }
+function closeLB(){ lb.classList.remove('on'); lb.setAttribute('aria-hidden','true'); }
+$('#lbClose').onclick = closeLB;
+lb.querySelector('.prev').onclick = () => show(cur-1);
+lb.querySelector('.next').onclick = () => show(cur+1);
+addEventListener('keydown', e => {
+  if (lb.classList.contains('on')){
+    if (e.key === 'Escape') closeLB(); if (e.key === 'ArrowRight') show(cur+1); if (e.key === 'ArrowLeft') show(cur-1);
+  } else if (e.key === 'Escape' && gv.classList.contains('on')) gv.classList.remove('on');
+});
+let sx = null;
+lb.addEventListener('touchstart', e => sx = e.touches[0].clientX, {passive:true});
+lb.addEventListener('touchend', e => { if (sx == null) return; const dx = e.changedTouches[0].clientX - sx; if (Math.abs(dx) > 50) show(cur + (dx < 0 ? 1 : -1)); sx = null; });
+
+if (order.length !== DATA.photos.length) console.error('photo count mismatch', order.length);
+requestAnimationFrame(() => document.documentElement.classList.add('ready'));
+</script>
+</body>
+</html>
